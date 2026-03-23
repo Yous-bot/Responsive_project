@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document2</title>
+    <style type="text/css">
+    body {
+        width: 100%;
+        font-family: Arial, Verdana, sans-serif;
+        background-color: #1c1c1c;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+        color: #fff;
+    }
+
+    .navbar {
+        width: 100%;
+        background-color: #111;
+        padding: 1rem 0;
+    }
+
+    .nav-links {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 1.5rem;
+        margin: 0;
+        padding: 2rem 0rem;
+    }
+
+    .nav-links li a {
+        text-decoration: none;
+        color: #be9f9f;
+        padding: 0.6rem 1.2rem;
+        border: 1px solid #9c9a55;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+        font-weight: 500;
+    }
+
+    .nav-links li a:hover {
+        background-color: #9c9a55;
+        color: #1c1c1c;
+    }
+
+    .nav-links li a:active {
+        transform: scale(0.97);
+    }
+
+    .Bio {
+        background-color: #262626;
+        width: 100%;
+        padding: 2rem 1rem;
+    }
+
+    .Bio h1 {
+        color: #c9a24d;
+    }
+
+    .Bio img {
+        border-radius: 50%;
+        width: 200px;
+        height: auto;
+        display: block;
+        margin: 1rem auto;
+    }
+
+    .Bio-columns {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem 1rem;
+    }
+
+    .Bio-columns > div {
+        background-color: #262626;
+        color: #be9f9f;
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .Bio-columns img {
+        width: 100%;
+        max-width: 250px;
+        height: auto;
+        display: block;
+        margin: 1rem auto;
+    }
+
+    .Bio-columns h2 {
+        color: #9c9a55;
+        margin-bottom: 0.5rem;
+    }
+
+    footer{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background-color: #383838;
+            padding: 2rem;
+            border-top: white 2px solid;
+        }
+
+    @media screen and (min-width: 921px) {
+        .Bio-columns {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+    </style>
+
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Homepagina</a></li>
+            <li><a href="overmij.html">Over mij</a></li>
+            <li><a href="projecten.html">Projecten</a></li>
+            <li><a href="werkplekleren.html">Werkplekleren</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="thema-intro.html">Themasite Intro</a></li>
+            <li><a href="thema-deel1.html">Biografie</a></li>
+            <li><a href="thema-deel2.html">Invloed</a></li>
+        </ul>
+    </nav>
+    <div class="Bio">
+        <h1>Biografie</h1>
+        <img src="/images/tupac-baby.jpg" alt="baby shakur">
+    </div>
+
+    <div class ="Bio-columns">
+    <div class ="Jeugd">
+        <section>
+            <h2>Jeugd</h2>
+        <p>
+            Tupac Amaru Shakur werd geboren op 16 juni 1971 in New York City. Zijn moeder, Afeni Shakur, was een actieve 
+            burgerrechtenactiviste, wat invloed had op zijn jeugd. Hierdoor kwam hij al jong in aanraking met thema’s als
+            gelijkheid en rechtvaardigheid. Tijdens zijn jeugd verhuisde hij vaak, wat zorgde voor weinig stabiliteit.
+            Dit maakte hem bewust van sociale verschillen en de uitdagingen in stedelijke gebieden. Hij volgde onderwijs
+            aan de Baltimore School for the Arts, waar hij zich bezighield met poëzie en theater. 
+            Deze omgeving gaf hem de ruimte om zichzelf creatief te uiten. Zijn jeugd en opleiding waren 
+            belangrijk voor zijn persoonlijke groei en wereldbeeld.
+        </p>
+        </section>
+        <img src="/images/kidpac.jpg" alt="kid shakur">
+    </div>
+
+    <div class="Muzikale carriere">
+        <section>
+            <h2>Muzikale carrière</h2>
+            <p>
+            Tupac Shakur begon zijn muzikale carrière begin jaren ’90 en groeide snel uit tot een van de meest invloedrijke 
+            rappers aller tijden. Zijn muziek combineerde krachtige teksten over sociale onrechtvaardigheid, 
+            armoede en het leven in de stedelijke gebieden met een sterke persoonlijke boodschap. 
+            Tupac stond bekend om zijn eerlijkheid en emotionele diepgang, wat veel luisteraars raakte. 
+            Hij bracht meerdere succesvolle albums uit die wereldwijd werden gewaardeerd. Met zijn unieke stijl en betrokkenheid bij 
+            maatschappelijke thema’s heeft Tupac een blijvende impact gehad op de hiphopcultuur en muziekgeschiedenis.
+            </p>
+        </section>
+        
+        <img src="/images/in-detail-what-exactly-made-tupac-so-charismatic-he-always-v0-6pq9m5liffnd1.webp" alt="music shakur">
+    </div>
+
+    <div class="Acteercarrière">
+        <section>
+        <h2>Acteercarriere</h2>
+        <p>
+            Tupac Shakur begon in de vroege jaren ’90 met acteren en verscheen in verschillende films. 
+            Hij kreeg bekendheid door zijn sterke aanwezigheid en overtuigende rollen, vaak in verhalen die maatschappelijke thema’s behandelden. 
+            Tupac speelde zowel in drama’s als actiefilms, waarbij hij zijn karakter diep en realistisch neerzette.
+            Zijn acteercarrière liet zien dat hij niet alleen muzikaal talent had,
+            maar ook een veelzijdige performer was die emoties en verhalen op een krachtige manier kon overbrengen.
+        </p>
+        </section>
+        <img src="/images/pacactor.jfif" alt="actor shakur">
+    </div>
+
+    <div class="Overlijden">
+        <section>
+        <h2>Overlijden</h2>
+        <p>Tupac Shakur overleed op 13 september 1996 op 25-jarige leeftijd. Zijn dood was het gevolg van een schietincident in Las Vegas, 
+            en het schokte de muziekwereld en zijn fans wereldwijd. Hoewel zijn leven vroeg eindigde, blijft zijn invloed groot door zijn muziek, 
+            poëzie en de thema’s die hij aankaartte. 
+            Zijn nalatenschap leeft voort in de hiphopcultuur en inspireert nog steeds veel mensen over de hele wereld.
+        </p>
+        </section>
+        <img src="/images/deathcar.avif" alt="death">
+    </div>
+    </div>
+
+    <footer class="footer">
+        <p><strong>Naam:</strong> Youssef Baghouri</p>
+        <p><strong>E-mail:</strong> r1122246@student.thomasmore.be</p>
+        <p><strong>Adres:</strong> Sint-Andriesstraat 2</p>
+        <p><strong>Telefoon:</strong> 034 324 040</p>
+        <p><strong>Vak:</strong> Responsive Webdesign</p>
+        <p><strong>Academiejaar:</strong> 2025 – 2026</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document3</title>
+    <style type="text/css">
+        body {
+            width: 100%;
+            font-family: Arial, Verdana, sans-serif;
+            background-color: #1c1c1c;
+            color: #be9f9f;
+            text-align: center;
+            height: 100%;
+        }
+
+        .navbar {
+            width: 100%;
+            background-color: #111;
+            padding: 1rem 0;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 0;
+            padding: 2rem 0rem;
+        }
+
+        .nav-links li a {
+           text-decoration: none;
+           color: #be9f9f;
+           padding: 0.6rem 1.2rem;
+           border: 1px solid #9c9a55;
+           border-radius: 6px;
+           transition: all 0.3s ease;
+           font-weight: 500;
+        }
+
+        .nav-links li a:hover {
+            background-color: #9c9a55;
+            color: #1c1c1c;
+        }
+
+        .nav-links li a:active {
+            transform: scale(0.97);
+        }
+
+        .divs {
+            display: grid;
+            grid-template-columns: 1fr;
+            margin: 2rem 20%;
+            gap: 2rem;
+            background-color: #1c1c1c;
+        }
+
+        .divs > div {
+            background-color: #262626;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        div > h2 {
+            color:#9c9a55;
+        }
+
+        footer{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background-color: #383838;
+            padding: 2rem;
+            border-top: white 2px solid;
+        }
+
+        @media screen and (min-width: 1200px){
+
+            .divs{
+                grid-template-columns: 1fr 1fr 1fr;
+                grid-template-areas: 
+                "div1 div2 div3"
+                "div4 div4 div4"
+                ;
+
+            }
+            
+            .div1{
+                grid-area: div1;
+            }
+
+            .div2{
+                grid-area: div2;
+            }
+
+            .div3{
+                grid-area: div3;
+            }
+
+            .div4{
+                grid-area: div4;
+            }
+        }
+            
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Homepagina</a></li>
+            <li><a href="overmij.html">Over mij</a></li>
+            <li><a href="projecten.html">Projecten</a></li>
+            <li><a href="werkplekleren.html">Werkplekleren</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="thema-intro.html">Themasite Intro</a></li>
+            <li><a href="thema-deel1.html">Biografie</a></li>
+            <li><a href="thema-deel2.html">Invloed</a></li>
+        </ul>
+    </nav>
+    <div class = "divs">
+    <div class = "div1">
+        <h2>Waarom ik vandaag de dag nog luister.</h1>
+        <p>
+           De muziek heeft de test van tijd vrij goed overleeft. Dit laat zien dat hij een visionair was die door had hoe je een
+           persoon kan raken op een emotioneel niveau. Dit is dannook de invloed die hij heeft op mij. Wanneer ik mij gefrustreerd voel 
+           heb ik een tupac lied die mijn gevoelens kan bevestigen, wanneer ik hoop zoek is er iets dat ik kan beluisteren enzovoort.
+        </p>
+    </div>
+    
+    <img src="" alt="">
+    <div class = "div2">
+        <h2>Hoe hij mij vandaag de dag beinvloed.</h1>
+        <p>
+            Vandaag de dag bekijk ik zijn boodschap op een andere manier dan toen ik wat jonger was. Ik nam de emoties in zijn tekst aan hoe 
+            ze aankwamen en begreep niet vanwaar zijn frustratie eigenlijk kwam waardoor ik nogal een oppervlakkig begrip had van wat hij zei. Naarmate 
+            je beter luisterd en meer teweten komt over hem besef je dat elke tekst werd geschreven in een bepaalde punt in zijn leven en dat er
+            momenten waren waar zijn denkbeeld een is die nogal duister was. Daarom voel ik mij niet meer al te beinvloed maar heb ik wel een hogere appreciatie
+            voor zijn werk.
+        </p>
+    </div>
+    <div class = "div3">
+        <h2>Waarom ik hem koos voor dit project.</h1>
+        <p>
+           Toen ik was aan het denken over welk thema ik ging kiezen had ik een Tupac lied op de achtergrond staan. Ik dacht dat het perfect uit kwam omdat 
+           ik een grote fan ben van Pac en omdat ik veel weet over zijn werk.
+        </p>
+    </div>
+    <div class = "div4">
+        <h2>Laatste gedachtes.</h1>
+        <p>
+            Ik heb dit deel van het project gemaakt met veel plezier en enthousiasme gemaakt omdat ik hou van het onderwerp en omdat ik graag
+            denk over deze dingen en ook omdat ik graag werk aan creatieve projectjes. De kleuren voor dit project heb ik bewust gekozen omdat ik 
+            denk dat ze de stijl van Tupac reflecteren en de afbeeldingen die ik heb gekozen zijn ook bewust gekozen. Ik hoop dat de lezers veel lezers
+            plezier hebben en dat het ze misschien gaat motiveren Tupac een kans te geven.
+        </p>
+    </div>
+    </div>
+
+    <footer class="footer">
+        <p><strong>Naam:</strong> Youssef Baghouri</p>
+        <p><strong>E-mail:</strong> r1122246@student.thomasmore.be</p>
+        <p><strong>Adres:</strong> Sint-Andriesstraat 2</p>
+        <p><strong>Telefoon:</strong> 034 324 040</p>
+        <p><strong>Vak:</strong> Responsive Webdesign</p>
+        <p><strong>Academiejaar:</strong> 2025 – 2026</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+    />
+
+    <style>
+        /* Zorg dat body en html de volledige viewport gebruiken */
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        /* Body als flex container: content neemt beschikbare ruimte, footer onderaan */
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1; /* Content stretch tussen navbar en footer */
+        }
+
+        /* Eventuele custom styling voor titles en placeholders */
+        .custom-box {
+            background-color: #262626;
+            color: #be9f9f;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+
+        footer p {
+            margin: 0.3rem 0;
+        }
+    </style>
+
+    <title>Bootstrap 5.3.8 skeleton</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Mijn Site</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Homepagina</a></li>
+                <li class="nav-item"><a class="nav-link" href="overmij.html">Over mij</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="Projecten.html" id="projectenDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Projecten
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="projectenDropdown">
+                        <li><a class="dropdown-item" href="Projecten.html">Projecten Intro</a></li>
+                        <li><a class="dropdown-item" href="project1.html">Project 1</a></li>
+                        <li><a class="dropdown-item" href="project2.html">Project 2</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="werkplekleren.html">Werkplekleren</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="thema-intro.html" id="themasiteDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Themasite Intro
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="themasiteDropdown">
+                        <li><a class="dropdown-item" href="thema-intro.html">Themasite Intro</a></li>
+                        <li><a class="dropdown-item" href="thema-deel1.html">Biografie</a></li>
+                        <li><a class="dropdown-item" href="thema-deel2.html">Invloed</a></li>
+
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+<main class="container-fluid mt-4 flex-grow-1">
+    <div class="row text-center">
+        <div class="col col-lg-6 col-md-6 col-sm-12">
+            <h2>Doel van het project</h2>
+            <p>Het project is ontwikkeld als een online bestellingsapp voor klanten van een eetzaak, met als doel het bestelproces eenvoudig, overzichtelijk en efficiënt te maken. Klanten kunnen verschillende drankjes selecteren en toevoegen aan een virtuele winkelmand, waarin het aantal geselecteerde items en het totale bedrag direct zichtbaar zijn. Door gebruik te maken van een login-systeem op basis van tokens, kunnen klanten veilig hun bestellingen plaatsen en beheren. Het hoofddoel van de applicatie is het verbeteren van de klantervaring door een snelle, gebruiksvriendelijke en betrouwbare besteloplossing te bieden.</p>
+        </div>
+        <div class=" colcol-lg-6 col-md-6 col-sm-12">
+            <h2>Opbouw van het project</h2>
+            <p>De applicatie is ontwikkeld met React en Vite, wat zorgt voor een snelle en moderne front-end ervaring. De winkelmandfunctionaliteit is zorgvuldig gecodeerd om zowel het aantal geselecteerde items als het totaalbedrag dynamisch bij te werken. Voor gebruikersbeheer en beveiligde toegang is een token-gebaseerd login-systeem geïmplementeerd, waardoor alleen geauthenticeerde klanten bestellingen kunnen plaatsen. De modulaire opbouw van de app maakt het eenvoudig om nieuwe functies toe te voegen of bestaande functionaliteit uit te breiden, en zorgt voor een overzichtelijke en onderhoudbare codebase.</p>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12 text-center">
+            <h2>Project1</h2>
+            <div class="row">
+                <div class = "col col-lg-6 col-md-6 col-sm-12">
+                    <img src="/images/Project2Image1.JPG" class="img-fluid rounded" alt="">
+                </div>
+                <div class = "col col-lg-6 col-md-6 col-sm-12">
+                    <img src="/images/Project2Image2.JPG" class="img-fluid rounded" alt="">
+                </div>
+
+            </div>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-12">
+
+        </div>
+    </div>
+</main>
+
+<footer class="bg-dark text-light py-4 mt-auto">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-6 mb-3 mb-md-0">
+                <p><strong>Naam:</strong> Youssef Baghouri</p>
+                <p><strong>E-mail:</strong> r1122246@student.thomasmore.be</p>
+                <p><strong>Adres:</strong> Sint-Andriesstraat 2</p>
+            </div>
+            <div class="col-md-6">
+                <p><strong>Telefoon:</strong> 034 324 040</p>
+                <p><strong>Vak:</strong> Responsive Webdesign</p>
+                <p><strong>Academiejaar:</strong> 2025 – 2026</p>
+            </div>
+        </div>
+        <div class="text-center mt-3">
+            <small>&copy; 2026 Youssef Baghouri</small>
+        </div>
+    </div>
+</footer>
+
+<script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+></script>
+</body>
+</html>

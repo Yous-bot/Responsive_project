@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      /* Zorg dat body en html de volledige viewport gebruiken */
+      html, body {
+        height: 100%;
+        margin: 0;
+      }
+
+      /* Body als flex container: content neemt beschikbare ruimte, footer onderaan */
+      body {
+        display: flex;
+        flex-direction: column;
+      }
+
+      main {
+        flex: 1; /* Content stretch tussen navbar en footer */
+      }
+
+      /* Eventuele custom styling voor titles en placeholders */
+      .custom-box {
+        background-color: #262626;
+        color: #be9f9f;
+        padding: 2rem;
+        border-radius: 8px;
+      }
+
+      footer p {
+        margin: 0.3rem 0;
+      }
+    </style>
+
+    <title>Bootstrap 5.3.8 skeleton</title>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Mijn Site</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Homepagina</a></li>
+            <li class="nav-item"><a class="nav-link" href="overmij.html">Over mij</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="Projecten.html" id="projectenDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Projecten
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="projectenDropdown">
+                <li><a class="dropdown-item" href="Projecten.html">Projecten Intro</a></li>
+                <li><a class="dropdown-item" href="project1.html">Project 1</a></li>
+                <li><a class="dropdown-item" href="project2.html">Project 2</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="werkplekleren.html">Werkplekleren</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="thema-intro.html" id="themasiteDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Themasite Intro
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="themasiteDropdown">
+                <li><a class="dropdown-item" href="thema-intro.html">Themasite Intro</a></li>
+                <li><a class="dropdown-item" href="thema-deel1.html">Biografie</a></li>
+                <li><a class="dropdown-item" href="thema-deel2.html">Invloed</a></li>
+
+              </ul>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Content -->
+    <main class="container-fluid mt-4 flex-grow-1 bg-light py-5">
+
+      <div class="row text-center mb-5">
+        <h1 class="fw-semibold mb-3">Korte uitleg over mijzelf</h1>
+        <p class="mx-auto text-muted" style="max-width: 800px;">
+
+          Ik ben een student aan Thomas More waar ik het graduaat Programmeren volg. Momenteel zit ik in mijn eerste jaar, maar dankzij eerder
+          behaalde vakken heb ik al enkele vrijstellingen gekregen. Hierdoor kan ik mij extra focussen op het verder ontwikkelen van mijn
+          programmeervaardigheden en het verdiepen van mijn kennis binnen IT.
+          <br>
+          <br>
+
+          Ik heb een sterke interesse in technologie en softwareontwikkeling en werk graag aan projecten waarin ik mijn vaardigheden kan
+          toepassen en verbeteren. Tijdens mijn opleiding leer ik verschillende programmeertalen en technieken die mij helpen om efficiënte
+          en gebruiksvriendelijke toepassingen te bouwen.
+          <br>
+          <br>
+          Onderaan deze pagina vind je een aantal afbeeldingen met links naar specifieke onderdelen van mijn website.
+          Deze leiden je naar pagina’s zoals “Over mij”, “Werkplekleren”, “Projecten” en “Contact”, waar je meer te weten komt
+          over mijn traject, mijn ervaringen en het werk dat ik als student realiseer.
+        </p>
+      </div>
+
+      <div class="row text-center g-4 px-3">
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="bg-white p-4 rounded shadow-sm h-100">
+            <h3 class="fw-medium">Over mij</h3>
+            <a href ="/Projecten.html">
+              <img src="/images/Personpicto.jpg" class="img-fluid rounded mt-3" alt="">
+            </a>
+
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="bg-white p-4 rounded shadow-sm h-100">
+            <h3 class="fw-medium">Werkplekleren</h3>
+            <a href ="/Projecten.html">
+              <img src="/images/Werkpleklerenpicto.jpg" class="img-fluid rounded mt-3" alt="">
+            </a>
+
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="bg-white p-4 rounded shadow-sm h-100">
+            <h3 class="fw-medium">Projecten</h3>
+            <a href ="/Projecten.html">
+              <img src="/images/Projectpicto.jpg" class="img-fluid rounded mt-3" alt="">
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="bg-white p-4 rounded shadow-sm h-100">
+            <h3 class="fw-medium">Contact</h3>
+            <a href ="/Projecten.html">
+              <img src="/images/Contactpicto.png" class="img-fluid rounded mt-3" alt="">
+            </a>
+
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="bg-dark text-light py-4 mt-auto">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-md-6 mb-3 mb-md-0">
+            <p><strong>Naam:</strong> Youssef Baghouri</p>
+            <p><strong>E-mail:</strong> r1122246@student.thomasmore.be</p>
+            <p><strong>Adres:</strong> Sint-Andriesstraat 2</p>
+          </div>
+          <div class="col-md-6">
+            <p><strong>Telefoon:</strong> 034 324 040</p>
+            <p><strong>Vak:</strong> Responsive Webdesign</p>
+            <p><strong>Academiejaar:</strong> 2025 – 2026</p>
+          </div>
+        </div>
+        <div class="text-center mt-3">
+          <small>&copy; 2026 Youssef Baghouri</small>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

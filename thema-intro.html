@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document1</title>
+
+    <style>
+        /* RESET */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Verdana, sans-serif;
+            background-color: #1c1c1c;
+            text-align: center;
+            color: #be9f9f;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #111;
+            padding: 0.5rem 0; /* lager */
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            padding: 2rem 0rem;
+        }
+
+        .nav-links li a {
+            text-decoration: none;
+            color: #be9f9f;
+            padding: 0.4rem 1rem; /* compacter */
+            border: 1px solid #9c9a55;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            background-color: #9c9a55;
+            color: #1c1c1c;
+        }
+
+        /* INTRO */
+        .intro-column {
+            background-color: #262626;
+            padding: 2rem;
+            margin: 2rem;
+        }
+
+        .intro-column h1 {
+            color: #c9a24d;
+            margin-top: 1rem;
+        }
+
+        .intro-column img {
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+
+        /* COLUMNS */
+        .columns {
+            display: grid;
+            grid-template-rows: 1fr 1fr 1fr;
+            background-color: #262626;
+            margin: 0 2rem 2rem;
+            padding: 2rem;
+            gap: 2rem;
+        }
+
+        .columns h2 {
+            color: #9c9a55;
+            margin-bottom: 0.5rem;
+        }
+
+        /* FOOTER */
+        footer {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background-color: #383838;
+            padding: 2rem;
+            border-top: 2px solid white;
+        }
+
+        /* DESKTOP */
+        @media screen and (min-width: 920px) {
+            .columns {
+                grid-template-columns: 1fr 1fr 1fr;
+                background-image: url(/images/background.webp);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+            }
+
+            .div3{
+                margin-right: 50%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <ul class="nav-links">
+        <li><a href="index.html">Homepagina</a></li>
+        <li><a href="overmij.html">Over mij</a></li>
+        <li><a href="projecten.html">Projecten</a></li>
+        <li><a href="werkplekleren.html">Werkplekleren</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="thema-intro.html">Themasite Intro</a></li>
+        <li><a href="thema-deel1.html">Biografie</a></li>
+        <li><a href="thema-deel2.html">Invloed</a></li>
+    </ul>
+</nav>
+
+<div class="intro-column">
+    <img src="/images/images.jfif" alt="intro shakur">
+    <h1>Introductie</h1>
+    <p>Tupac is mijn favoriete artiest omdat zijn muziek niet alleen ritme en melodie heeft, maar ook een verhaal vertelt. Hij durft onderwerpen aan te snijden die echt leven, zoals ongelijkheid, strijd en persoonlijke groei. Zijn authenticiteit en passie maken elke track krachtig en betekenisvol.</p>
+</div>
+
+<div class="columns">
+    <div>
+        <h2>Hoe ik hem heb ontdekt</h2>
+        <p>Ik ontdekte Tupac toen ik op zoek was naar muziek met een diepere boodschap dan alleen beats. Een vriend liet me een paar van zijn nummers horen, en ik was meteen gegrepen door zijn manier van rappen en de emoties die hij overbracht. Sindsdien ben ik fan.</p>
+    </div>
+    <div>
+        <h2>Hoe zijn muziek mij doet voelen</h2>
+        <p>Tupac’s muziek laat me altijd nadenken en voelen. Soms inspireert het me om sterker te zijn, andere keren raakt het me emotioneel door de eerlijkheid en rauwheid van zijn teksten. Het voelt alsof hij rechtstreeks met je praat en je meeneemt in zijn wereld.</p>
+    </div>
+    <div class = "div3">
+        <h2>Favoriete lied/quote</h2>
+        <p>“Reality is wrong. Dreams are for real.”
+            Deze quote spreekt me aan omdat hij laat zien dat je altijd moet blijven geloven in je dromen, zelfs als de wereld tegenzit.</p>
+    </div>
+</div>
+
+<footer>
+    <p><strong>Naam:</strong> Youssef Baghouri</p>
+    <p><strong>E-mail:</strong> r1122246@student.thomasmore.be</p>
+    <p><strong>Adres:</strong> Sint-Andriesstraat 2</p>
+    <p><strong>Telefoon:</strong> 034 324 040</p>
+    <p><strong>Vak:</strong> Responsive Webdesign</p>
+    <p><strong>Academiejaar:</strong> 2025 – 2026</p>
+</footer>
+
+</body>
+</html>

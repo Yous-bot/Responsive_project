@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+    />
+
+    <style>
+        /* Zorg dat body en html de volledige viewport gebruiken */
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        /* Body als flex container: content neemt beschikbare ruimte, footer onderaan */
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1; /* Content stretch tussen navbar en footer */
+        }
+
+        /* Eventuele custom styling voor titles en placeholders */
+        .custom-box {
+            background-color: #262626;
+            color: #be9f9f;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+
+        footer p {
+            margin: 0.3rem 0;
+        }
+    </style>
+
+    <title>Bootstrap 5.3.8 skeleton</title>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Mijn Site</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Homepagina</a></li>
+                <li class="nav-item"><a class="nav-link" href="overmij.html">Over mij</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="Projecten.html" id="projectenDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Projecten
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="projectenDropdown">
+                        <li><a class="dropdown-item" href="Projecten.html">Projecten Intro</a></li>
+                        <li><a class="dropdown-item" href="project1.html">Project 1</a></li>
+                        <li><a class="dropdown-item" href="project2.html">Project 2</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="werkplekleren.html">Werkplekleren</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="thema-intro.html" id="themasiteDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Themasite Intro
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="themasiteDropdown">
+                        <li><a class="dropdown-item" href="thema-intro.html">Themasite Intro</a></li>
+                        <li><a class="dropdown-item" href="thema-deel1.html">Biografie</a></li>
+                        <li><a class="dropdown-item" href="thema-deel2.html">Invloed</a></li>
+
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container mt-4 main-content">
+
+    <div class="row text-center g-4">
+        <div class="col-lg-6 col-md-6 col-sm-12">
+            <div class="content-box">
+                <h2>Doel van het project</h2>
+                <p>
+                    De applicatie is opgebouwd met een moderne webstack. De server is ontwikkeld met Node.js, terwijl de front-end views zijn gerealiseerd met EJS, waardoor dynamische HTML-pagina’s gemakkelijk kunnen worden gegenereerd. Alle scripts zijn geschreven in TypeScript, wat zorgt voor striktere typecontrole en minder fouten tijdens het ontwikkelen.
+
+                    De data wordt opgeslagen in een MongoDB database, waarin gebruikersinformatie, favorieten en blacklists worden bijgehouden. Voor actuele skin-informatie wordt een externe Fortnite API geraadpleegd. Het login-systeem maakt gebruik van tokens voor veilige sessiebeheer en authenticatie. Verder bevat het project aparte modules voor de shop, favorietenlijst, blacklist en gebruikersinstellingen, waardoor de code overzichtelijk en onderhoudbaar blijft. Deze opbouw zorgt ervoor dat de applicatie schaalbaar, veilig en gebruiksvriendelijk is.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6 col-sm-12">
+            <div class="content-box">
+                <h2>Opbouw van het project</h2>
+                <p>
+                    Het project is ontwikkeld om Fortnite-skin gebruikers een overzichtelijke en interactieve ervaring te bieden bij het ontdekken en beheren van skins. De applicatie haalt gegevens zowel uit een externe API als uit een interne database, waardoor gebruikers een up-to-date overzicht van beschikbare skins krijgen.
+
+                    Gebruikers kunnen skins bekijken, kopen via een geïntegreerde shop, toevoegen aan hun favorietenlijst of bepaalde skins blacklisten zodat ze deze niet meer te zien krijgen. Door middel van een veilig login-systeem gebaseerd op tokens, kunnen gebruikers hun persoonlijke account beheren. Daarnaast kunnen gebruikers via de instellingenpagina hun naam, wachtwoord en andere persoonlijke gegevens eenvoudig aanpassen. Het hoofddoel van het project is dus het combineren van een aantrekkelijke gebruikersinterface met functionaliteit om Fortnite-skins efficiënt te ontdekken, beheren en personaliseren.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5 text-center">
+        <div class="col-12">
+            <h2 class="project-title">Project 1</h2>
+        </div>
+    </div>
+
+    <div class="row g-4 mt-2">
+        <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="project1.html">
+                <img src="/images/Project1Image1.JPG" class="project-img" alt="">
+            </a>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="project1.html">
+                <img src="/images/Project1Image2.JPG" class="project-img" alt="">
+            </a>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="project1.html">
+                <img src="/images/Project1Image3.JPG" class="project-img" alt="">
+            </a>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="project1.html">
+                <img src="/images/Project1Image4.JPG" class="project-img" alt="">
+            </a>
+        </div>
+    </div>
+
+</main>
+
+<footer class="bg-dark text-light py-4 mt-auto">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-6 mb-3 mb-md-0">
+                <p><strong>Naam:</strong> Youssef Baghouri</p>
+                <p><strong>E-mail:</strong> r1122246@student.thomasmore.be</p>
+                <p><strong>Adres:</strong> Sint-Andriesstraat 2</p>
+            </div>
+            <div class="col-md-6">
+                <p><strong>Telefoon:</strong> 034 324 040</p>
+                <p><strong>Vak:</strong> Responsive Webdesign</p>
+                <p><strong>Academiejaar:</strong> 2025 – 2026</p>
+            </div>
+        </div>
+        <div class="text-center mt-3">
+            <small>&copy; 2026 Youssef Baghouri</small>
+        </div>
+    </div>
+</footer>
+
+<script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+></script>
+</body>
+</html>

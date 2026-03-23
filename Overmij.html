@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+    />
+
+    <style>
+        /* Zorg dat body en html de volledige viewport gebruiken */
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        /* Body als flex container: content neemt beschikbare ruimte, footer onderaan */
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1; /* Content stretch tussen navbar en footer */
+        }
+
+        /* Eventuele custom styling voor titles en placeholders */
+        .custom-box {
+            background-color: #262626;
+            color: #be9f9f;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+
+        footer p {
+            margin: 0.3rem 0;
+        }
+    </style>
+
+    <title>Bootstrap 5.3.8 skeleton</title>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Mijn Site</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Homepagina</a></li>
+                <li class="nav-item"><a class="nav-link active" href="overmij.html">Over mij</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="Projecten.html" id="projectenDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Projecten
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="projectenDropdown">
+                        <li><a class="dropdown-item" href="Projecten.html">Projecten Intro</a></li>
+                        <li><a class="dropdown-item" href="project1.html">Project 1</a></li>
+                        <li><a class="dropdown-item" href="project2.html">Project 2</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="werkplekleren.html">Werkplekleren</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="thema-intro.html" id="themasiteDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Themasite Intro
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="themasiteDropdown">
+                        <li><a class="dropdown-item" href="thema-intro.html">Themasite Intro</a></li>
+                        <li><a class="dropdown-item" href="thema-deel1.html">Biografie</a></li>
+                        <li><a class="dropdown-item" href="thema-deel2.html">Invloed</a></li>
+
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container-fluid mt-4 flex-grow-1 bg-light py-5">
+
+    <div class="row text-center mb-5">
+        <h1 class="fw-semibold mb-3">Over mij</h1>
+        <p class="mx-auto text-muted" style="max-width: 800px;">
+            Naast mijn studies ben ik een sociaal en actief persoon. Ik hou ervan om buiten bezig te zijn en ben graag onder de mensen.
+            In mijn vrije tijd speel ik voetbal in een vriendenploeg, wat voor mij de ideale combinatie is van sport en plezier met vrienden.
+            <br>
+            <br>
+            Daarnaast kijk ik graag films samen met vrienden en vind ik het leuk om nieuwe dingen te ontdekken, zoals af en toe reizen
+            of nieuwe plekken verkennen. Ik haal veel energie uit gesprekken met anderen en ben iemand die zich goed voelt in sociale
+            situaties — een echte extrovert dus.
+            <br>
+            <br>
+            Naast mijn sociale en sportieve kant heb ik ook een sterke interesse in technologie. Mijn passie voor programmeren is de voorbije
+            jaren gegroeid en heeft mij uiteindelijk geleid naar mijn huidige studierichting. Ik haal voldoening uit het oplossen van problemen
+            en het bouwen van toepassingen, en ik ben gemotiveerd om mij hierin verder te ontwikkelen.
+        </p>
+    </div>
+
+    <div class="row text-center g-4 px-3">
+        <h2 class="fw-semibold mb-4">Het graduaat Programmeren</h2>
+
+        <div class="col-lg-6 col-md-6 col-sm-12">
+            <div class="bg-white p-4 rounded shadow-sm h-100 text-start">
+                <h3 class="fw-medium mb-3">Deel 1 — Opleidingsfasen</h3>
+                <p class="text-muted">
+                    Fase 1
+                    Je start met kleine programmeeroefeningen en groeit naar een eerste echte applicatie die in team wordt ontwikkeld en gebruikt kan worden door echte klanten. Je leert niet alleen programmeren, maar ook hoe je webinterfaces ontwerpt, databanken opzet en beheert, en hoe je samenwerkt in team. Daarnaast leer je de noden van een klant analyseren.
+
+                    Fase 2
+                    De projecten worden complexer en groter. Testing en security worden belangrijker, en je applicaties draaien op verschillende platformen zoals servers en mobiele toestellen. Je ontwikkelt zelfs apps voor app stores. Daarnaast doe je uitgebreide werkervaring op met twee stageperiodes van telkens 7 weken.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6 col-sm-12">
+            <div class="bg-white p-4 rounded shadow-sm h-100 text-start">
+                <h3 class="fw-medium mb-3">Deel 2 — Vakken en leerinhoud</h3>
+                <p class="text-muted">
+                    De opleiding bestaat uit verschillende vakken rond databanken, applicatieontwikkeling en professionele vaardigheden. Je leert onder andere programmeren, werken met databanken, user interfaces bouwen en webapplicaties ontwikkelen.
+
+                    Daarnaast komen ook onderwerpen zoals testing, security, netwerken en besturingssystemen aan bod. In de tweede fase werk je meer met geavanceerde technieken zoals server-side programming en mobiele apps.
+
+                    Studiepunten geven aan hoeveel tijd je nodig hebt: gemiddeld 25 à 30 uur per studiepunt.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-12">
+            <div class="bg-white p-4 rounded shadow-sm text-start">
+                <h3 class="fw-medium mb-3">Deel 3 — Praktijkervaring</h3>
+                <p class="text-muted">
+                    Deze opleiding is sterk praktijkgericht. Je leert door echte projecten uit te werken in Scrum-teams en krijgt feedback van professionals uit het werkveld.
+
+                    Werkplekleren is een belangrijk onderdeel: je loopt stage in een ICT-bedrijf en leert rechtstreeks van ervaren programmeurs. Zo bouw je niet alleen kennis op, maar ook echte werkervaring.
+
+                    Op het einde van de opleiding heb je een diploma én praktijkervaring, wat je aantrekkelijk maakt voor werkgevers.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</main>
+
+<footer class="bg-dark text-light py-4 mt-auto">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-6 mb-3 mb-md-0">
+                <p><strong>Naam:</strong> Youssef Baghouri</p>
+                <p><strong>E-mail:</strong> r1122246@student.thomasmore.be</p>
+                <p><strong>Adres:</strong> Sint-Andriesstraat 2</p>
+            </div>
+            <div class="col-md-6">
+                <p><strong>Telefoon:</strong> 034 324 040</p>
+                <p><strong>Vak:</strong> Responsive Webdesign</p>
+                <p><strong>Academiejaar:</strong> 2025 – 2026</p>
+            </div>
+        </div>
+        <div class="text-center mt-3">
+            <small>&copy; 2026 Youssef Baghouri</small>
+        </div>
+    </div>
+</footer>
+
+<script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+></script>
+</body>
+</html>
